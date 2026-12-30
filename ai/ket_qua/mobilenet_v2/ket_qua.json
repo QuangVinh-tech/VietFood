@@ -1,0 +1,34 @@
+{
+  "model": "mobilenet_v2",
+  "top1": 0.8595600724220276,
+  "top3": 0.9717991948127747,
+  "macro_f1": 0.861016571521759,
+  "kich_thuoc_MB": 8.991369,
+  "suy_luan_cpu_ms": 14.446615002816543,
+  "nguong_tin_cay": 0.5,
+  "lop": [
+    "Banh cuon",
+    "Banh mi",
+    "Banh xeo",
+    "Bun bo Hue",
+    "Bun rieu",
+    "Cao lau",
+    "Com tam",
+    "Goi cuon",
+    "Hu tieu",
+    "Mi quang",
+    "Pho",
+    "Xoi xeo"
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "kich_thuoc_anh": 224
+}

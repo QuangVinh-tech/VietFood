@@ -1,0 +1,34 @@
+{
+  "model": "efficientnet_b0",
+  "top1": 0.8917089700698853,
+  "top3": 0.9802594184875488,
+  "macro_f1": 0.8898451924324036,
+  "kich_thuoc_MB": 16.143527,
+  "suy_luan_cpu_ms": 17.747959995176643,
+  "nguong_tin_cay": 0.35,
+  "lop": [
+    "Banh cuon",
+    "Banh mi",
+    "Banh xeo",
+    "Bun bo Hue",
+    "Bun rieu",
+    "Cao lau",
+    "Com tam",
+    "Goi cuon",
+    "Hu tieu",
+    "Mi quang",
+    "Pho",
+    "Xoi xeo"
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "kich_thuoc_anh": 224
+}

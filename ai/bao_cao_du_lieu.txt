@@ -1,0 +1,77 @@
+Tổng số ảnh đọc được: 25136
+File bỏ qua: 31
+
+SỐ ẢNH THEO MÓN:
+  Banh beo: 645
+  Banh bot loc: 720
+  Banh can: 744
+  Banh canh: 964
+  Banh chung: 506
+  Banh cuon: 1140
+  Banh duc: 662
+  Banh gio: 641
+  Banh khot: 835
+  Banh mi: 1336
+  Banh pia: 444
+  Banh tet: 686
+  Banh trang nuong: 795
+  Banh xeo: 1173
+  Bun bo Hue: 1530
+  Bun dau mam tom: 916
+  Bun mam: 773
+  Bun rieu: 1151
+  Bun thit nuong: 747
+  Ca kho to: 676
+  Canh chua: 825
+  Cao lau: 618
+  Chao long: 1073
+  Com tam: 942
+  Goi cuon: 855
+  Hu tieu: 983
+  Mi quang: 884
+  Nem chua: 542
+  Pho: 807
+  Xoi xeo: 523
+
+Nhóm ảnh trùng hoặc gần trùng: 212
+Trong đó trùng giữa hai món khác nhau: 50
+Ảnh nhỏ hơn 224 px: 347
+
+ĐƯỜNG DẪN MẪU:
+  Images/Test/Banh beo/109.jpg
+  Images/Test/Banh pia/218.jpg
+  Images/Test/Ca kho to/383.jpg
+  Images/Test/Xoi xeo/495.jpg
+  Images/Train/Banh canh/326.jpg
+  Images/Train/Banh duc/14.jpg
+  Images/Train/Banh mi/1279.jpg
+  Images/Train/Banh trang nuong/311.jpg
+  Images/Train/Bun bo Hue/223.jpg
+  Images/Train/Bun mam/643.jpg
+  Images/Train/Ca kho to/405.jpg
+  Images/Train/Chao long/60.jpg
+  Images/Train/Hu tieu/222.jpg
+  Images/Train/Pho/20.jpg
+  Images/Validate/Banh pia/201.jpg
+
+FILE BỎ QUA (tối đa 20):
+  LICENSE - không phải ảnh
+  Urls/Banh beo.txt - không phải ảnh
+  Urls/Banh bot loc.txt - không phải ảnh
+  Urls/Banh can.txt - không phải ảnh
+  Urls/Banh canh.txt - không phải ảnh
+  Urls/Banh chung.txt - không phải ảnh
+  Urls/Banh cuon.txt - không phải ảnh
+  Urls/Banh duc.txt - không phải ảnh
+  Urls/Banh gio.txt - không phải ảnh
+  Urls/Banh khot.txt - không phải ảnh
+  Urls/Banh mi.txt - không phải ảnh
+  Urls/Banh pia.txt - không phải ảnh
+  Urls/Banh tet.txt - không phải ảnh
+  Urls/Banh trang nuong.txt - không phải ảnh
+  Urls/Banh xeo.txt - không phải ảnh
+  Urls/Bun bo Hue.txt - không phải ảnh
+  Urls/Bun dau mam tom.txt - không phải ảnh
+  Urls/Bun mam.txt - không phải ảnh
+  Urls/Bun rieu.txt - không phải ảnh
+  Urls/Bun thit nuong.txt - không phải ảnh

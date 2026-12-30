@@ -1,0 +1,16 @@
+1. Giải nén dự án vào D:\  ->  có thư mục D:\VietFood\ai
+2. Mở Terminal:
+     cd D:\VietFood\ai
+     python -m venv .venv
+     .venv\Scripts\activate
+     pip install -r requirements.txt
+3. Kiểm tra dữ liệu (tạo file bao_cao_du_lieu.txt, hãy gửi file này lại):
+     python kiem_tra_du_lieu.py D:\HinhAnhMonAnViet.zip
+4. Chia train/val/test 70/15/15 (xóa và tạo lại thư mục data):
+     python chia_du_lieu.py D:\HinhAnhMonAnViet.zip
+5. Huấn luyện hai mô hình (cần mạng ở lần đầu để tải trọng số ImageNet):
+     python huan_luyen.py --model mobilenet_v2
+     python huan_luyen.py --model efficientnet_b0
+   Kết quả nằm trong thư mục ket_qua.
+Lưu ý: điền cột nguon và giay_phep trong danh_sach_anh.csv. Chạy lại bước 4 sẽ ghi đè file này,
+nên hãy lưu một bản sao trước.
