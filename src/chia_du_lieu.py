@@ -1,6 +1,6 @@
 import sys, random, collections, csv, shutil
 from pathlib import Path
-from chung import doc_zip
+from doc_anh_zip import doc_zip
 
 if __name__ == '__main__':
     anh, _ = doc_zip(sys.argv[1])
@@ -15,10 +15,10 @@ if __name__ == '__main__':
         if len({a['lop'] for a in g}) == 1:          # ảnh trùng giữa 2 món: nhãn không chắc, loại
             theo_lop[g[0]['lop']].append(max(g, key=lambda a: a['rong'] * a['cao']))
     rng = random.Random(42)
-    chon = [d.strip() for d in open('mon_an.txt', encoding='utf-8-sig') if d.strip()]
+    chon = [d.strip() for d in open('danh_sach_mon.txt', encoding='utf-8-sig') if d.strip()]
     thieu = [m for m in chon if m not in theo_lop]
     if thieu:
-        sys.exit(f'Không có thư mục ảnh cho: {thieu}. Hãy sửa mon_an.txt')
+        sys.exit(f'Không có thư mục ảnh cho: {thieu}. Hãy sửa danh_sach_mon.txt')
     # Món ngoài danh mục: lấy tối đa 30 ảnh mỗi món để thử "không nhận ra món"
     for lop in sorted(set(theo_lop) - set(chon)):
         ds = sorted(theo_lop.pop(lop), key=lambda a: a['md5'])

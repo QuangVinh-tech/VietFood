@@ -1,5 +1,5 @@
 import sys, collections
-from chung import doc_zip
+from doc_anh_zip import doc_zip
 
 if __name__ == '__main__':
     anh, bo_qua = doc_zip(sys.argv[1])
